@@ -1,0 +1,14 @@
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\bin\Debug\net10.0\DispositivosElectronicos.exe
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\bin\Debug\net10.0\DispositivosElectronicos.deps.json
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\bin\Debug\net10.0\DispositivosElectronicos.runtimeconfig.json
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\bin\Debug\net10.0\DispositivosElectronicos.dll
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\bin\Debug\net10.0\DispositivosElectronicos.pdb
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\DispositivosElectronicos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\DispositivosElectronicos.AssemblyInfoInputs.cache
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\DispositivosElectronicos.AssemblyInfo.cs
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\DispositivosElectronicos.csproj.CoreCompileInputs.cache
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\DispositivosElectronicos.dll
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\refint\DispositivosElectronicos.dll
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\DispositivosElectronicos.pdb
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\DispositivosElectronicos.genruntimeconfig.cache
+C:\Clase de Programacion 2\tarea  5 interface\DispositivosElectronicos\obj\Debug\net10.0\ref\DispositivosElectronicos.dll
